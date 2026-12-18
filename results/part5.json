@@ -1,0 +1,717 @@
+[
+  {
+    "columns": [
+      "graphName"
+    ],
+    "count": 0,
+    "rows": []
+  },
+  {
+    "columns": [],
+    "count": 0,
+    "rows": []
+  },
+  {
+    "columns": [
+      "pairs",
+      "minWeight",
+      "maxWeight"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        50000,
+        157,
+        1960
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "graphName",
+      "nodeCount",
+      "relationshipCount"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        "movieGraph",
+        3883,
+        100000
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "title",
+      "year",
+      "pageRank",
+      "numRatings",
+      "coRatedNeighbours"
+    ],
+    "count": 15,
+    "rows": [
+      [
+        "American Beauty",
+        1999,
+        9.679,
+        3428,
+        673
+      ],
+      [
+        "Star Wars: Episode IV - A New Hope",
+        1977,
+        9.119,
+        2991,
+        698
+      ],
+      [
+        "Star Wars: Episode V - The Empire Strikes Back",
+        1980,
+        9.078,
+        2990,
+        701
+      ],
+      [
+        "Raiders of the Lost Ark",
+        1981,
+        7.99,
+        2514,
+        675
+      ],
+      [
+        "Fargo",
+        1996,
+        7.038,
+        2513,
+        619
+      ],
+      [
+        "Silence of the Lambs, The",
+        1991,
+        6.759,
+        2578,
+        628
+      ],
+      [
+        "Godfather, The",
+        1972,
+        6.335,
+        2223,
+        596
+      ],
+      [
+        "Shawshank Redemption, The",
+        1994,
+        6.282,
+        2227,
+        599
+      ],
+      [
+        "Matrix, The",
+        1999,
+        6.267,
+        2590,
+        589
+      ],
+      [
+        "Sixth Sense, The",
+        1999,
+        6.073,
+        2459,
+        584
+      ],
+      [
+        "Saving Private Ryan",
+        1998,
+        5.997,
+        2653,
+        598
+      ],
+      [
+        "Back to the Future",
+        1985,
+        5.758,
+        2583,
+        586
+      ],
+      [
+        "Star Wars: Episode VI - Return of the Jedi",
+        1983,
+        5.634,
+        2883,
+        579
+      ],
+      [
+        "Schindler's List",
+        1993,
+        5.574,
+        2304,
+        582
+      ],
+      [
+        "Pulp Fiction",
+        1994,
+        5.476,
+        2171,
+        565
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "filmA",
+      "filmB",
+      "weight"
+    ],
+    "count": 16,
+    "rows": [
+      [
+        "Star Wars: Episode IV - A New Hope",
+        "Star Wars: Episode V - The Empire Strikes Back",
+        1960
+      ],
+      [
+        "Star Wars: Episode IV - A New Hope",
+        "Raiders of the Lost Ark",
+        1667
+      ],
+      [
+        "Star Wars: Episode V - The Empire Strikes Back",
+        "Star Wars: Episode VI - Return of the Jedi",
+        1640
+      ],
+      [
+        "Star Wars: Episode V - The Empire Strikes Back",
+        "Raiders of the Lost Ark",
+        1620
+      ],
+      [
+        "Star Wars: Episode IV - A New Hope",
+        "Star Wars: Episode VI - Return of the Jedi",
+        1587
+      ],
+      [
+        "Star Wars: Episode IV - A New Hope",
+        "Matrix, The",
+        1480
+      ],
+      [
+        "Star Wars: Episode V - The Empire Strikes Back",
+        "Matrix, The",
+        1462
+      ],
+      [
+        "Silence of the Lambs, The",
+        "American Beauty",
+        1398
+      ],
+      [
+        "Terminator 2: Judgment Day",
+        "Matrix, The",
+        1379
+      ],
+      [
+        "Shawshank Redemption, The",
+        "Silence of the Lambs, The",
+        1377
+      ],
+      [
+        "Fargo",
+        "American Beauty",
+        1376
+      ],
+      [
+        "American Beauty",
+        "Being John Malkovich",
+        1352
+      ],
+      [
+        "Sixth Sense, The",
+        "American Beauty",
+        1341
+      ],
+      [
+        "Star Wars: Episode IV - A New Hope",
+        "Terminator 2: Judgment Day",
+        1340
+      ],
+      [
+        "Terminator 2: Judgment Day",
+        "Star Wars: Episode V - The Empire Strikes Back",
+        1340
+      ],
+      [
+        "Silence of the Lambs, The",
+        "Fargo",
+        1339
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "graphName"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        "movieGraph"
+      ]
+    ]
+  },
+  {
+    "columns": [],
+    "count": 0,
+    "rows": []
+  },
+  {
+    "columns": [
+      "pairs",
+      "minWeight",
+      "maxWeight"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        50000,
+        117,
+        734
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "graphName",
+      "nodeCount",
+      "relationshipCount"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        "userSimilarity",
+        6040,
+        100000
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "communityCount",
+      "modularity",
+      "ranLevels"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        4826,
+        0.158615421812715,
+        1
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "communityId",
+      "size"
+    ],
+    "count": 3,
+    "rows": [
+      [
+        4276,
+        792
+      ],
+      [
+        1736,
+        235
+      ],
+      [
+        1273,
+        190
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "communityId",
+      "communitySize",
+      "topGenres"
+    ],
+    "count": 3,
+    "rows": [
+      [
+        4276,
+        792,
+        [
+          "Drama (68786)",
+          "Comedy (55595)",
+          "Action (37508)"
+        ]
+      ],
+      [
+        1736,
+        235,
+        [
+          "Comedy (28908)",
+          "Drama (26587)",
+          "Action (23014)"
+        ]
+      ],
+      [
+        1273,
+        190,
+        [
+          "Drama (31299)",
+          "Comedy (22663)",
+          "Thriller (10859)"
+        ]
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "communityId",
+      "highRatings",
+      "overRepresentedGenres"
+    ],
+    "count": 3,
+    "rows": [
+      [
+        4276,
+        341467,
+        [
+          "Film-Noir x1.06",
+          "War x1.04",
+          "Sci-Fi x1.03"
+        ]
+      ],
+      [
+        1736,
+        170492,
+        [
+          "Children's x1.25",
+          "Action x1.22",
+          "Adventure x1.2"
+        ]
+      ],
+      [
+        1273,
+        132049,
+        [
+          "Documentary x1.66",
+          "Film-Noir x1.47",
+          "Mystery x1.22"
+        ]
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "userId",
+      "degree"
+    ],
+    "count": 10,
+    "rows": [
+      [
+        19,
+        1
+      ],
+      [
+        23,
+        1
+      ],
+      [
+        42,
+        1
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        199,
+        1
+      ],
+      [
+        429,
+        1
+      ],
+      [
+        474,
+        1
+      ],
+      [
+        475,
+        1
+      ],
+      [
+        536,
+        1
+      ],
+      [
+        577,
+        1
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "pair",
+      "hops",
+      "intermediateUsers",
+      "totalCost",
+      "userChain"
+    ],
+    "count": 4,
+    "rows": [
+      [
+        [
+          3718,
+          1524
+        ],
+        3,
+        2,
+        0.0182,
+        [
+          3718,
+          4169,
+          4277,
+          1524
+        ]
+      ],
+      [
+        [
+          3403,
+          1753
+        ],
+        2,
+        1,
+        0.0136,
+        [
+          3403,
+          4277,
+          1753
+        ]
+      ],
+      [
+        [
+          4062,
+          4277
+        ],
+        1,
+        0,
+        0.0071,
+        [
+          4062,
+          4277
+        ]
+      ],
+      [
+        [
+          4277,
+          5831
+        ],
+        1,
+        0,
+        0.0017,
+        [
+          4277,
+          5831
+        ]
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "uid",
+      "reachableUsers",
+      "avgHops",
+      "maxHops"
+    ],
+    "count": 3,
+    "rows": [
+      [
+        3718,
+        1216,
+        2.3,
+        3
+      ],
+      [
+        3403,
+        1216,
+        2.02,
+        3
+      ],
+      [
+        4277,
+        1216,
+        1.02,
+        2
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "hops",
+      "users"
+    ],
+    "count": 3,
+    "rows": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        847
+      ],
+      [
+        3,
+        368
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "center",
+      "neighbour",
+      "community",
+      "weight"
+    ],
+    "count": 12,
+    "rows": [
+      [
+        4277,
+        4169,
+        4276,
+        734
+      ],
+      [
+        4277,
+        1680,
+        4276,
+        639
+      ],
+      [
+        4277,
+        4448,
+        4276,
+        626
+      ],
+      [
+        4277,
+        1285,
+        4276,
+        612
+      ],
+      [
+        4277,
+        424,
+        4276,
+        602
+      ],
+      [
+        4277,
+        2909,
+        4276,
+        579
+      ],
+      [
+        4277,
+        5831,
+        4276,
+        578
+      ],
+      [
+        4277,
+        1015,
+        4276,
+        564
+      ],
+      [
+        4277,
+        549,
+        4276,
+        545
+      ],
+      [
+        4277,
+        3391,
+        4276,
+        529
+      ],
+      [
+        4277,
+        3224,
+        4276,
+        528
+      ],
+      [
+        4277,
+        4344,
+        4276,
+        518
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "leftId",
+      "rightId",
+      "links"
+    ],
+    "count": 6,
+    "rows": [
+      [
+        1273,
+        1273,
+        8439
+      ],
+      [
+        1273,
+        1736,
+        10465
+      ],
+      [
+        1273,
+        4276,
+        6640
+      ],
+      [
+        1736,
+        1736,
+        10491
+      ],
+      [
+        1736,
+        4276,
+        7107
+      ],
+      [
+        4276,
+        4276,
+        6858
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "graphName"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        "userSimilarity"
+      ]
+    ]
+  },
+  {
+    "columns": [],
+    "count": 0,
+    "rows": []
+  },
+  {
+    "columns": [],
+    "count": 0,
+    "rows": []
+  }
+]

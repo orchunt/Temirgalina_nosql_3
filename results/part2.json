@@ -1,0 +1,181 @@
+[
+  {
+    "columns": [],
+    "count": 0,
+    "rows": []
+  },
+  {
+    "columns": [],
+    "count": 0,
+    "rows": []
+  },
+  {
+    "columns": [],
+    "count": 0,
+    "rows": []
+  },
+  {
+    "columns": [],
+    "count": 0,
+    "rows": []
+  },
+  {
+    "columns": [],
+    "count": 0,
+    "rows": []
+  },
+  {
+    "columns": [],
+    "count": 0,
+    "rows": []
+  },
+  {
+    "columns": [],
+    "count": 0,
+    "rows": []
+  },
+  {
+    "columns": [],
+    "count": 0,
+    "rows": []
+  },
+  {
+    "columns": [],
+    "count": 0,
+    "rows": []
+  },
+  {
+    "columns": [
+      "batches",
+      "total",
+      "committedOperations",
+      "failedOperations",
+      "errorMessages"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        101,
+        1000209,
+        1000209,
+        0,
+        {}
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "users"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        6040
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "movies"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        3883
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "genres"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        18
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "movieGenreLinks"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        6408
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "ratings"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        1000209
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "label",
+      "id",
+      "c"
+    ],
+    "count": 0,
+    "rows": []
+  },
+  {
+    "columns": [
+      "duplicatedRatings"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        0
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "duplicateGenres"
+    ],
+    "count": 1,
+    "rows": [
+      [
+        0
+      ]
+    ]
+  },
+  {
+    "columns": [
+      "name",
+      "state"
+    ],
+    "count": 5,
+    "rows": [
+      [
+        "genre_name",
+        "ONLINE"
+      ],
+      [
+        "movie_id",
+        "ONLINE"
+      ],
+      [
+        "movie_title",
+        "ONLINE"
+      ],
+      [
+        "movie_year",
+        "ONLINE"
+      ],
+      [
+        "user_id",
+        "ONLINE"
+      ]
+    ]
+  }
+]
